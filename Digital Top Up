@@ -1,0 +1,7 @@
+echo "# Digital-Top-Up-" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/unlocktools509-bit/Digital-Top-Up-.git
+git push -u origin main
